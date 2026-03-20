@@ -1,4 +1,4 @@
-# Jogo-de-adivinha-o-PARADIGMAS-DA_PROGRAMAÇÃO
+# Jogo-de-adivinhacao-PARADIGMAS-DA_PROGRAMAÇÃO
 
 # 🎮 Jogo de Adivinhação em Python
 Projeto simples desenvolvido em Python utilizando conceitos de
